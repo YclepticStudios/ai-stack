@@ -30,7 +30,15 @@
       "alias": "hy4-flash",
       "gpu": "auto",
       "max-context": 524288,
-      "kv": "fp16",
+      "kv": "fp8",
+      "vision": "dynamic"
+    },
+    {
+      "model": "/models/Inkling-2-Mini-NVFP4-q8.basalt",
+      "alias": "inkling-2-mini",
+      "gpu": "auto",
+      "max-context": 524288,
+      "kv": "fp8",
       "vision": "dynamic"
     }
   ],

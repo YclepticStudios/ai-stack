@@ -93,6 +93,27 @@
             },
           },
         },
+        "inkling-2-mini": {
+          "limit": {
+            "context": 524288,
+            "output": 64000,
+          },
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cache": {
+              "read": 0.2,
+              "write": 8,
+            },
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true,
+              "toggle": true,
+              "effort": ["low", "medium", "high", "max"],
+            },
+          },
+        },
       },
     },
   },

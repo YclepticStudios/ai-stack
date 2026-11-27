@@ -14,6 +14,7 @@ MODELS=(
   "jesdga/Qwen3.8-27B-Basalt Qwen3.8-27B-QUASAR-NVFP4.basalt"
   "jesdga/DeepSeek-V4.1-Flash-1017-Basalt DeepSeek-V4.1-Flash-1017-UD-IQ2_XXS.basalt"
   "jesdga/Hy4-flash-Basalt Hy4-flash-NVFP4.basalt"
+  "jesdga/Inkling-2-Mini-Basalt Inkling-2-Mini-NVFP4-q8.basalt"
 )
 
 for entry in "${MODELS[@]}"; do
