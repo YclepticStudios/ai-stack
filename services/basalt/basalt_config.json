@@ -34,7 +34,7 @@
       "vision": "dynamic"
     },
     {
-      "model": "/models/Inkling-2-Mini-NVFP4-q8.basalt",
+      "model": "/models/Inkling-2-Mini-NVFP4-MX8.basalt",
       "alias": "inkling-2-mini",
       "gpu": "auto",
       "max-context": 524288,
