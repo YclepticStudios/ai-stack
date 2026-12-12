@@ -15,35 +15,12 @@
             "minimal": null,
             "low": "low",
             "medium": "medium",
-            "high": "high",
-            "xhigh": null,
+            "high": null,
+            "xhigh": "xhigh",
             "max": null
           },
           "input": ["text", "image"],
           "contextWindow": 262144,
-          "maxTokens": 64000,
-          "cost": {
-            "input": 4,
-            "output": 20,
-            "cacheRead": 0.2,
-            "cacheWrite": 8
-          }
-        },
-        {
-          "id": "qwen3.8-27b",
-          "name": "Qwen3.8:27B",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "off": "none",
-            "minimal": null,
-            "low": "low",
-            "medium": "medium",
-            "high": "high",
-            "xhigh": null,
-            "max": null
-          },
-          "input": ["text", "image"],
-          "contextWindow": 250000,
           "maxTokens": 64000,
           "cost": {
             "input": 4,
@@ -66,7 +43,30 @@
             "max": "max"
           },
           "input": ["text", "image"],
-          "contextWindow": 524288,
+          "contextWindow": 1048576,
+          "maxTokens": 64000,
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cacheRead": 0.2,
+            "cacheWrite": 8
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B A3B",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": null
+          },
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
           "maxTokens": 64000,
           "cost": {
             "input": 4,
@@ -89,7 +89,7 @@
             "max": "max"
           },
           "input": ["text", "image"],
-          "contextWindow": 524288,
+          "contextWindow": 1048576,
           "maxTokens": 64000,
           "cost": {
             "input": 4,
@@ -104,7 +104,7 @@
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
-            "minimal": null,
+            "minimal": "minimal",
             "low": "low",
             "medium": "medium",
             "high": "high",
@@ -112,7 +112,30 @@
             "max": "max"
           },
           "input": ["text", "image"],
-          "contextWindow": 524288,
+          "contextWindow": 1048576,
+          "maxTokens": 64000,
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cacheRead": 0.2,
+            "cacheWrite": 8
+          }
+        },
+        {
+          "id": "ernie-5.5-flash",
+          "name": "ERNIE 5.5 Flash",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": null,
+            "max": null
+          },
+          "input": ["text"],
+          "contextWindow": 1048576,
           "maxTokens": 64000,
           "cost": {
             "input": 4,
