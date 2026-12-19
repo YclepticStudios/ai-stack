@@ -8,7 +8,7 @@ services:
     ports:
       - "127.0.0.1:9931:9931"
     volumes:
-      - ./.hf-cache/basalt:/models:ro
+      - ./basalt/models:/models:ro
       - ./basalt/basalt_config.json:/data/basalt_config.json:ro
       - basalt-data:/data:rw
     stop_grace_period: 60s

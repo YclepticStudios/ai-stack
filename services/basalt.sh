@@ -5,7 +5,7 @@
 set -euo pipefail
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
-MODEL_DIR="$DIR/.hf-cache/basalt"
+MODEL_DIR="$DIR/basalt/models"
 mkdir -p "$MODEL_DIR"
 
 # "<repo> <file>" - one line per model

@@ -1,4 +1,4 @@
-.hf-cache/
+services/*/models/
 scratch/
 
 harnesses/config/opencode/*
