@@ -1,8 +1,8 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "defaultProvider": "basalt",
-  "defaultModel": "qwen3.8-flash-next",
-  "defaultThinkingLevel": "medium",
+  "defaultModel": "qwen4-35b-a3b",
+  "defaultThinkingLevel": "xhigh",
   "lastChangelogVersion": "1.5.2",
   "theme": "dark",
   "hideThinkingBlock": true,
