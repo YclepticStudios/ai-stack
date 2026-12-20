@@ -9,31 +9,10 @@
         "baseURL": "http://127.0.0.1:9931/v1",
       },
       "models": {
-        "qwen3.8-flash-next": {
-          "limit": {
-            "context": 262144,
-            "output": 64000,
-          },
-          "cost": {
-            "input": 4,
-            "output": 20,
-            "cache": {
-              "read": 0.2,
-              "write": 8,
-            },
-          },
-          "capabilities": {
-            "reasoning": {
-              "supported": true,
-              "toggle": true,
-              "effort": ["low", "medium", "xhigh"],
-            },
-          },
-        },
         "deepseek-v4.1-flash": {
           "limit": {
             "context": 1048576,
-            "output": 64000,
+            "output": 131072,
           },
           "cost": {
             "input": 4,
@@ -54,7 +33,7 @@
         "qwen4-35b-a3b": {
           "limit": {
             "context": 1048576,
-            "output": 64000,
+            "output": 131072,
           },
           "cost": {
             "input": 4,
@@ -75,7 +54,7 @@
         "hy4-flash": {
           "limit": {
             "context": 1048576,
-            "output": 64000,
+            "output": 131072,
           },
           "cost": {
             "input": 4,
@@ -96,7 +75,7 @@
         "inkling-2-mini": {
           "limit": {
             "context": 1048576,
-            "output": 64000,
+            "output": 131072,
           },
           "cost": {
             "input": 4,
@@ -117,7 +96,7 @@
         "ernie-5.5-flash": {
           "limit": {
             "context": 1048576,
-            "output": 64000,
+            "output": 131072,
           },
           "cost": {
             "input": 4,
@@ -132,6 +111,48 @@
               "supported": true,
               "toggle": true,
               "effort": ["low", "medium", "high"],
+            },
+          },
+        },
+        "mistral-5-nano": {
+          "limit": {
+            "context": 1048576,
+            "output": 131072,
+          },
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cache": {
+              "read": 0.2,
+              "write": 8,
+            },
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true,
+              "toggle": false,
+              "effort": ["low", "high", "max"],
+            },
+          },
+        },
+        "muse-glimmer-1.5": {
+          "limit": {
+            "context": 1048576,
+            "output": 131072,
+          },
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cache": {
+              "read": 0.2,
+              "write": 8,
+            },
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true,
+              "toggle": false,
+              "effort": ["low", "medium", "high", "xhigh"],
             },
           },
         },

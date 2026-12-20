@@ -2,7 +2,7 @@ services:
   # Basalt inference engine
   basalt:
     build:
-      context: https://github.com/jesdga95/basalt.git#v0.7.3
+      context: https://github.com/jesdga95/basalt.git#v0.10.0
     container_name: basalt
     restart: unless-stopped
     ports:
@@ -10,7 +10,6 @@ services:
     volumes:
       - ./basalt/models:/models:ro
       - ./basalt/basalt_config.json:/data/basalt_config.json:ro
-      - basalt-data:/data:rw
     stop_grace_period: 60s
     deploy:
       resources:
@@ -28,6 +27,3 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:9932:9932"
-
-volumes:
-  basalt-data:
