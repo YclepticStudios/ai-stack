@@ -2,7 +2,7 @@ services:
   # Basalt inference engine
   basalt:
     build:
-      context: https://github.com/jesdga95/basalt.git#v0.10.0
+      context: https://github.com/jesdga95/basalt.git#v0.11.0
     container_name: basalt
     restart: unless-stopped
     ports:
