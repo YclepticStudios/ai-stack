@@ -51,69 +51,6 @@
             },
           },
         },
-        "hy4-flash": {
-          "limit": {
-            "context": 1048576,
-            "output": 131072,
-          },
-          "cost": {
-            "input": 4,
-            "output": 20,
-            "cache": {
-              "read": 0.2,
-              "write": 8,
-            },
-          },
-          "capabilities": {
-            "reasoning": {
-              "supported": true,
-              "toggle": true,
-              "effort": ["high", "max"],
-            },
-          },
-        },
-        "inkling-2-mini": {
-          "limit": {
-            "context": 1048576,
-            "output": 131072,
-          },
-          "cost": {
-            "input": 4,
-            "output": 20,
-            "cache": {
-              "read": 0.2,
-              "write": 8,
-            },
-          },
-          "capabilities": {
-            "reasoning": {
-              "supported": true,
-              "toggle": true,
-              "effort": ["minimal", "low", "medium", "high", "max"],
-            },
-          },
-        },
-        "ernie-5.5-flash": {
-          "limit": {
-            "context": 1048576,
-            "output": 131072,
-          },
-          "cost": {
-            "input": 4,
-            "output": 20,
-            "cache": {
-              "read": 0.2,
-              "write": 8,
-            },
-          },
-          "capabilities": {
-            "reasoning": {
-              "supported": true,
-              "toggle": true,
-              "effort": ["low", "medium", "high"],
-            },
-          },
-        },
         "mistral-5-nano": {
           "limit": {
             "context": 1048576,
